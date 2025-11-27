@@ -1,0 +1,10 @@
+{
+    "vsmqtt.brokerProfiles": [
+        {
+            "name": "tegar",
+            "host": "broker.emqx.io",
+            "port": 8074,
+            "clientId": "vsmqtt_client_dbb4"
+        }
+    ]
+}
