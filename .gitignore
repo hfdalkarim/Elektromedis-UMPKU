@@ -1,0 +1,10 @@
+# Server leftovers that can hold personal data
+tmp/
+sess_*
+error_log
+*.log
+
+# System files
+desktop.ini
+Thumbs.db
+.DS_Store
